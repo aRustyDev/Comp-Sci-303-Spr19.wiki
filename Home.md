@@ -2,7 +2,7 @@ Welcome to the Comp-Sci-303-Spr19 wiki!
 
 ### Stack Applications
 
-[Stack Applications] (https://github.com/RedGrinGrumbler/Comp-Sci-303-Spr19/wiki/Stack-Applications "Wiki Link")
+[Stack Applications](https://github.com/RedGrinGrumbler/Comp-Sci-303-Spr19/wiki/Stack-Applications "Wiki Link")
 
 ### Pointers and References
 
