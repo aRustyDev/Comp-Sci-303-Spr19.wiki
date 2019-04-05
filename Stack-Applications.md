@@ -1,5 +1,5 @@
 ### Infix to Postfix (.cpp/.h)
-[Infix to Postfix](https://github.com/RedGrinGrumbler/Comp-Sci-303-Spr19/blob/master/SRCCode_InfixToPostfixParens.cpp ".cpp")      
+[Infix_to_Postfix.cpp](https://github.com/RedGrinGrumbler/Comp-Sci-303-Spr19/blob/master/SRCCode_InfixToPostfixParens.cpp ".cpp")      
 
 [Infix_to_Postfix.h](https://github.com/RedGrinGrumbler/Comp-Sci-303-Spr19/blob/master/SRCCode_InfixToPostfixParens.h ".h")
 ### Linked List Stack (.h)
