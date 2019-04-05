@@ -6,4 +6,4 @@ Welcome to the Comp-Sci-303-Spr19 wiki!
 
 ### Pointers and References
 
-[Pointers and References] (https://github.com/RedGrinGrumbler/Comp-Sci-303-Spr19/wiki/Pointers-and-References "Wiki Link")
+[Pointers and References](https://github.com/RedGrinGrumbler/Comp-Sci-303-Spr19/wiki/Pointers-and-References "Wiki Link")
